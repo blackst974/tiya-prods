@@ -132,4 +132,9 @@ export const videos = [
     url: 'https://youtube.com/shorts/-iNSQtgEd7w',
     category: 'vlog',
   },
+  {
+    title: 'JO 2024',
+    url: 'https://youtube.com/shorts/mzHVZvusRcY',
+    category: 'vlog',
+  },
 ];
