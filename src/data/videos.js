@@ -127,4 +127,9 @@ export const videos = [
     url: 'https://youtu.be/68_AawSrpO8',
     category: 'tutoriel',
   },
+  {
+    title: 'Nouvelle Orléans',
+    url: 'https://youtube.com/shorts/-iNSQtgEd7w',
+    category: 'vlog',
+  },
 ];
