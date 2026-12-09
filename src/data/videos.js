@@ -98,6 +98,16 @@ export const videos = [
     category: 'storytelling',
   },
   {
+    title: 'Nouvelle Orléans',
+    url: 'https://youtube.com/shorts/-iNSQtgEd7w',
+    category: 'vlog',
+  },
+  {
+    title: 'JO 2024',
+    url: 'https://youtube.com/shorts/mzHVZvusRcY',
+    category: 'vlog',
+  },
+  {
     title: 'New York City',
     url: 'https://youtu.be/lZIAQPMLwNg',
     category: 'vlog',
@@ -126,15 +136,5 @@ export const videos = [
     title: 'Tutoriel',
     url: 'https://youtu.be/68_AawSrpO8',
     category: 'tutoriel',
-  },
-  {
-    title: 'Nouvelle Orléans',
-    url: 'https://youtube.com/shorts/-iNSQtgEd7w',
-    category: 'vlog',
-  },
-  {
-    title: 'JO 2024',
-    url: 'https://youtube.com/shorts/mzHVZvusRcY',
-    category: 'vlog',
   },
 ];
