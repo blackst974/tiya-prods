@@ -1,6 +1,7 @@
 export const categories = [
   { id: 'all', label: 'Toutes les vidéos' },
   { id: 'avatar-ia', label: 'Avatar IA' },
+  { id: 'motion-design', label: 'Motion Design' },
   { id: 'publicites', label: 'Publicités' },
   { id: 'clip-video', label: 'Clip vidéo' },
   { id: 'anime', label: 'Anime' },
