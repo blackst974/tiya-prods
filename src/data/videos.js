@@ -12,7 +12,7 @@
     featured: true,                        // facultatif : true = affichée sur l'accueil (6 maximum)
   },
 
-  Catégories : avatar-ia, publicites, clip-video, anime, documentaire, vlog, tutoriel, ugc, storytelling, autres
+  Catégories : avatar-ia, motion-design, publicites, clip-video, anime, documentaire, vlog, tutoriel, ugc, storytelling, autres
 
   L'ordre ci-dessous est l'ordre d'affichage. La première vidéo de « Toutes les vidéos » s'affiche en grand.
   Une entrée invalide est ignorée sans casser le site : la console du navigateur (npm run dev)
@@ -136,5 +136,10 @@ export const videos = [
     title: 'Tutoriel',
     url: 'https://youtu.be/68_AawSrpO8',
     category: 'tutoriel',
+  },
+  {
+    title: 'Les 4 saisons',
+    url: 'https://youtu.be/bJzbMbeWs28',
+    category: 'motion-design',
   },
 ];
